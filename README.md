@@ -1,8 +1,8 @@
-# Tymur - portfolio & multiplayer chess
+# Tymur Marenych — portfolio & multiplayer chess
 
-Computer Science student at the University of Liverpool (BSc Computer Science with a Year in Industry, 2026-2030), learning web development through small projects. Interested in UK software engineering internships for Summer 2027.
+Computer Science student at the University of Liverpool (BSc Computer Science with a Year in Industry, 2026-2030), with early web development work experience at Valtech (winter 2021/22). Seeking a UK technology internship for Summer 2027.
 
-This repository brings together my portfolio, Chess by Tymur and earlier visual experiments. My original chess project used Node.js, PHP/MySQL, JWT and Pusher; the maintained version uses one Node.js server with SQLite and server-validated chess rules. See the [architecture notes](docs/ARCHITECTURE.md) for the differences between versions.
+This repository brings together my portfolio, Chess by Tymur and earlier visual experiments. My original chess project used Node.js, PHP/MySQL, JWT and Pusher; the September 2026 maintenance version uses one Node.js server with SQLite and server-validated chess rules. The maintenance version is distinct from my original student project. See the [architecture notes](docs/ARCHITECTURE.md) for the differences between versions.
 
 [Download my CV (PDF)](blog/Tymur-Marenych-CV.pdf)
 
@@ -68,4 +68,4 @@ Tests exercise authentication, authorization, legal moves, game completion, chat
 
 Historical commits contained credentials. Removing them from the current tree does not revoke them; see the security notes.
 
-[GitHub profile](https://github.com/MoonlightUser)
+[GitHub profile](https://github.com/MoonlightUser) · [LinkedIn](https://www.linkedin.com/in/tymur-marenych/)
